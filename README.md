@@ -1,7 +1,7 @@
 # Local Voice Assistant: Case Study
 
-> A Brazilian Portuguese voice assistant for the home that listens, speaks, and remembers across conversations, running on the owner's own machine with no subscription.
-> **Source code is private.** This repository documents the project; a live walkthrough is available on request.
+> A Brazilian Portuguese voice assistant for the home that listens, speaks, and remembers across conversations, running on the owner's own machine, with a cloud model only as a fallback, and no subscription.
+> **Source code is private.** This repository documents the project; a walkthrough with sanitized demo data is available on request.
 
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?logo=homeassistant&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker%20Compose-2496ED?logo=docker&logoColor=white)
